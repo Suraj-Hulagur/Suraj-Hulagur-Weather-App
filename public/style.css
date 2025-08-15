@@ -1,0 +1,91 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+input, button {
+  outline: none;
+}
+div.card, .rounded-lg, .rounded-xl {
+  transition: box-shadow 0.15s, background 0.15s;
+  box-shadow: 0 2px 8px rgba(55,110,180,.09);
+}
+.bg-blue-50, .bg-blue-100, .bg-blue-200, .bg-blue-300, .bg-blue-400, .bg-blue-500, .bg-blue-600, .bg-green-100 {
+  transition: background 0.3s;
+}
+
+/* NEW Hourly Forecast Premium Cards */
+#hourly-forecast {
+  display: flex;
+  flex-wrap: wrap;
+  overflow-x: auto;
+  gap: 18px;
+  padding: 8px 0 8px 8px;
+}
+#hourly-forecast > div {
+  min-width: 118px;
+  max-width: 148px;
+  padding: 18px 11px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #e0e7ff 60%, #c7d2fe 100%);
+  box-shadow: 0 2px 12px rgba(50, 100, 200, 0.10);
+  border: 1.7px solid #dbeafe;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-right: 0;
+  margin-bottom: 4px;
+  transition: background 0.25s, box-shadow 0.2s;
+}
+#hourly-forecast > div:not(:last-child) {
+  margin-right: 18px;
+}
+
+/* Responsive for mobile/minimized screens */
+@media (max-width: 900px) {
+  #hourly-forecast {
+    gap: 10px;
+    padding-left: 3px;
+  }
+  #hourly-forecast > div {
+    min-width: 84px;
+    max-width: 110px;
+    padding: 11px 6px;
+    font-size: 14px;
+    gap: 7px;
+    margin-right: 10px;
+  }
+}
+
+/* For super small screens: cards scroll horizontally */
+@media (max-width: 550px) {
+  #hourly-forecast {
+    flex-wrap: nowrap;
+    gap: 7px;
+    padding-left: 3px;
+  }
+  #hourly-forecast > div {
+    min-width: 82px;
+    max-width: 98px;
+    margin-right: 7px;
+    padding: 9px 3px;
+    gap: 5px;
+  }
+}
+
+/* General visual polish */
+#current-weather, #chatbot-advice {
+  animation: fadeIn 0.4s cubic-bezier(.27,.8,.31,1);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+#chatHistory {
+  font-family: 'Inter', monospace, sans-serif;
+}
+::-webkit-scrollbar {
+  width: 8px; background: #e7eaf2;
+}
+::-webkit-scrollbar-thumb {
+  background: #b7c5e1; border-radius: 6px;
+}

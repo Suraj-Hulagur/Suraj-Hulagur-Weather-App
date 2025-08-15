@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App by Suraj Hulagur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-white to-blue-100 text-gray-900 min-h-screen flex flex-col items-center py-6">
+    <h1 class="text-4xl font-bold mb-2 flex items-center gap-2">
+        ☀️ <span class="text-black">Weather App by Suraj Hulagur</span>
+    </h1>
+    <div id="bestOutdoor" class="mb-3"></div>
+    <div class="w-[96vw] max-w-3xl p-6 bg-white bg-opacity-90 backdrop-blur-md rounded-2xl shadow-lg border">
+        <div class="flex gap-2 mb-2 items-center">
+            <div id="locationName" class="font-bold text-lg w-44"></div>
+            <input id="city" type="text" placeholder="Enter city" class="flex-1 px-3 py-2 rounded-lg border text-black focus:outline-blue-400 bg-blue-50 placeholder-gray-500">
+            <button id="searchBtn" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg">Search</button>
+        </div>
+        <div id="current-weather" class="mb-4"></div>
+        <!-- Responsive, scrollable hourly forecast row -->
+        <div id="hourly-forecast" class="flex overflow-x-auto gap-6 py-2 mb-4"></div>
+        <div id="five-day-outlook" class="grid grid-cols-2 sm:grid-cols-5 gap-2 mb-4"></div>
+        <div id="chatbot-advice" class="mb-2"></div>
+        <div class="mt-4 p-3 rounded-lg border bg-gray-100">
+            <div class="font-semibold mb-1 text-blue-900">
+                Ask the Weather Coach: (e.g., "Can I run at 6pm?", "Is it safe to dry clothes?", "How's the air quality?")
+            </div>
+            <div class="flex gap-2">
+                <input id="chatInput" placeholder="Type your weather question..." class="flex-1 px-2 py-1 border rounded">
+                <button id="askBtn" class="bg-blue-600 hover:bg-blue-700 text-white px-4 rounded">Ask</button>
+            </div>
+            <div id="chatHistory" class="max-h-36 overflow-y-auto mt-2 text-[15px]"></div>
+        </div>
+    </div>
+<footer class="mt-8 text-xs text-gray-400 flex flex-col items-center">
+
+  <span class="mt-1 text-gray-500">
+    Suraj Hulagur —
+    <a href="https://github.com/Suraj-Hulagur" target="_blank" class="text-blue-500 hover:underline">GitHub</a> |
+    <a href="https://www.linkedin.com/in/suraj-hulagur/" target="_blank" class="text-blue-500 hover:underline">LinkedIn</a>
+  </span>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
